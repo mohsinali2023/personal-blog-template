@@ -1,0 +1,208 @@
+body,*::after,*::before{
+    box-sizing: border-box;
+    
+    
+}
+body{
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+    color: #b5afaf;
+    background-color: #7034ff;
+    font-family: 'Helvetica neue';
+}
+h1,h2,h3,h4,h5,h6,.title{
+    font-family: 'Economica', sans-serif;
+    text-transform: uppercase;
+    font-weight: bold;
+    margin: 0 0 1rem;
+    padding: 1rem;
+    color: #e3ebed;
+}
+h2{
+    font-size: 1.6rem;
+    color: #e3ebed;
+}
+.fixed-width{
+    margin: 0 auto;
+    width: 940px;
+}
+.datablock{
+    margin: 10% auto;
+    overflow: hidden;
+    clear: both;
+}
+
+
+/*////////////////////////////////////////////////////////
+                        Header
+///////////////////////////////////////////////////////*/
+
+.header{
+    border-top: 5px solid #035E7B;
+    margin-top: auto;
+}
+.navbar{
+    position: relative;
+    overflow: hidden;
+}
+
+.identity{
+    font-family: 'Lobster', cursive;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 2.4rem;
+    display: block;
+    position: absolute;
+    float: left;
+    top: 1rem;
+    bottom: 1rem;
+    color: #e3ebed;
+}
+
+.navbar nav{
+    font-family: 'Bebas Neue';
+    float: right;
+
+}
+.header nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+}
+.header nav li{
+    margin-right: 3rem;
+    color: #A2A77F;
+}
+ul:last-child{
+    margin-right: 0;
+}
+.header nav ul a{
+    text-decoration: none;
+    color: inherit;
+}
+.header nav li a em{
+    display: block;
+    color: #e3ebed;
+    font-size: 1.6rem;
+    font-family: 'Bebas Neue';
+    font-style: normal;
+}
+p{
+    margin: 0.5rem 0;
+    line-height: 1.3;
+    font-family:'Economica',sans-serif ;
+    padding: 0.5em 1em;
+}
+a{
+    color: inherit;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-family: 'Economica',sans-serif;
+    font-weight: bold;
+    padding: 1rem;
+}
+
+/*////////////////////////////////////////////////////////
+                        Main Visual
+////////////////////////////////////////////////////////*/
+
+figcaption{
+    background-color: #C2DFE3;
+    width: inherit;
+    
+}
+figcaption .title{
+    font-size: 1.6rem;
+    padding: 0.5em;
+    color: #000;
+
+}
+figure{
+    overflow: hidden;
+    clear: both;
+    margin: 0;
+    
+}
+figcaption p{
+    color: #000;
+}
+/*////////////////////////////////////////////////////////
+                        Claims
+////////////////////////////////////////////////////////*/
+.claim{
+    width: 30%;
+    margin-right: 5%;
+    float: left;
+    /* overflow: hidden; */
+}
+.claim:last-child{
+    margin-right: 0;
+}
+.claim a{
+    padding: 1rem;
+    color: #e5e9cb;
+}
+
+
+
+/*////////////////////////////////////////////////////////
+                        Portfolio
+////////////////////////////////////////////////////////*/
+.portfolio{
+    overflow: hidden;
+    clear: both;
+}
+.portfolio::before{
+    content: '';
+    background: url('..images/pattern.PNG');
+    background-repeat: repeat-x;
+    height: 2rem;
+    display: block;
+}
+.portfolio>h2{
+    background-color: #C2DFE3;
+    color: #000;
+    text-align: center;
+}
+.item{
+    width: 20%;
+    margin-right: 5%;
+    float: left;
+}
+.item:last-child{
+    margin-right: 0;
+}
+.portfolio a{
+    color: #e5e9cb;
+}
+
+/*////////////////////////////////////////////////////////
+                        Footer
+////////////////////////////////////////////////////////*/
+
+.copyright{
+    float: left;
+}
+.developer{
+    float: right;
+}
+
+.footer-content{
+    overflow: hidden;
+}
+.footer-content em{
+    font-weight: bold;
+    font-style: normal;
+    color: #5f5959;
+    letter-spacing: 1px;
+}
+footer{
+    background-color: #C2DFE3;
+    color: #000;
+    word-spacing: 3px;
+    font-size: 1rem;
+    font-family: 'Bebas Neue';
+    padding: 1rem;
+    clear: both;
+}
